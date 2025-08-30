@@ -1,0 +1,13 @@
+<h1>Lista de Estudiantes</h1>
+<table border="1">
+  <tr>
+    <th>Nombre</th>
+    <th>Nota</th>
+  </tr>
+  {{#each students}}
+  <tr {{#if (gt nota 15)}}style="background-color: #d4edda;"{{/if}}>
+    <td>{{nombre}}</td>
+    <td>{{nota}}</td>
+  </tr>
+  {{/each}}
+</table>
